@@ -1,0 +1,4 @@
+booster_joint_interface/PrepareControlTransitionCommand command
+---
+bool success
+string message
