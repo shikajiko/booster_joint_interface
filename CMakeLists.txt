@@ -11,12 +11,10 @@ find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Joint.msg"
-  "msg/PrepareControlTransitionCommand.msg"
   "msg/SetJoints.msg"
   "msg/SetTorques.msg"
-  "srv/PrepareControlTransition.srv"
-  "srv/PrepareModeSwitch.srv"
-  "srv/PrepareUpperControl.srv"
+  "msg/TransitionCommand.msg"
+  "srv/PrepareTransition.srv"
 )
 
 ament_export_dependencies(rosidl_default_runtime)
