@@ -1,4 +1,4 @@
 booster_joint_interface/TransitionCommand command
 ---
 bool success
-string message
+float32 delay_second
