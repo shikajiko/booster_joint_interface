@@ -14,6 +14,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SetJoints.msg"
   "msg/SetTorques.msg"
   "msg/TransitionCommand.msg"
+  "msg/SetZeroGripper.msg"
   "srv/PrepareTransition.srv"
 )
 
